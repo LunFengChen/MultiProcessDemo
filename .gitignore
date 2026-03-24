@@ -1,0 +1,57 @@
+# ==========================
+# Android Built Artifacts
+# ==========================
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+build/
+app/build/
+ProcessSignDemo/build/
+ProcessSignDemo/app/build/
+
+# ==========================
+# C/C++ Native Artifacts
+# ==========================
+.cxx/
+obj/
+*.so
+# 明确不忽略我们的 libsign.so，如果你希望它被分享（如果需要保留，请注释掉上面那行，或者用 !libsign.so）
+# 但根据常规开源习惯，二进制不要传，让使用者自己编译
+
+# ==========================
+# Tooling & Environments
+# ==========================
+.gradle/
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# Keystore files (WARNING: DO NOT PUBLISH THESE)
+*.jks
+*.keystore
+
+# ==========================
+# Python & Frida Scripting
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# ==========================
+# Temporary / Workspace logs
+# ==========================
+*.log
+*.log.*
+*.txt
+# 但如果你有自定义的文档比如 readme.txt，可以加 !readme.txt
+!task.md
